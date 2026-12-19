@@ -53,8 +53,8 @@ The two main-guide arms are symmetrical with respect to the auxiliary arm. If po
 ---
 
 ## Observation
+<img width="841" height="688" alt="tgvcfrewert" src="https://github.com/user-attachments/assets/58bce4d6-94a6-4e26-b237-ad78bb771f9d" />
 
-<img width="1280" height="1114" alt="image" src="https://github.com/user-attachments/assets/e784090a-90be-4ed4-b92c-4935dffd21e0" />
 
 ---
 
